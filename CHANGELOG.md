@@ -1,6 +1,18 @@
 `.` minor | `-` Fix | `+` Addition | `^` improvement | `!` Change | `*` important | `>` Refactor
 
 
+## 2026-12-04 [v0.8.38](https://github.com/aipack-ai/aipack/compare/v0.8.37...v0.8.38)
+
+- `^` Amazon Bedrock - Improve model reasoning support, pricing, and aliases, including Ergo. Add bearer token authentication via `AWS_BEARER_TOKEN_BEDROCK`.
+- `^` Model pricing and aliases 
+  - Bedrock Ergo and Nova models
+  - Gemini 4 Carbon, Hydrogen, and Neon.
+  - GPT-6.2 Sol and Astra, Claude Fable 5.2  
+  - Update GPT-5.6 Sol pricing.
+- `^` Gemini - Route all Gemini 4 models through the `gemini_ix` adapter, not just Argon.
+- `.` Dependencies - Update `genai` to `0.8.0-alpha.1`, `modql` to `0.8.0`, and `rusqlite` to `0.43`. Also update `lpdf` and `sysinfo`.
+
+
 ## 2026-10-27 [v0.8.37](https://github.com/aipack-ai/aipack/compare/v0.8.36...v0.8.37)
 
 - `^` Model Pricing & Aliases
